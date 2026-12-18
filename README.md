@@ -22,10 +22,6 @@ At Coinbase, I worked on identity verification and automated end-to-end tests fo
 
 I built the Casa das Alianças app for iOS and Android, from the checkout APIs to animations that respect reduced motion settings.
 
-### A bug I fixed
-
-At Hibu, some answered calls showed up as missed. I traced the bug to out-of-order events and fixed the call routing state machine.
-
 ### How I work
 
 I set project rules for Claude Code and Cursor, then use them to draft regression tests and review code.

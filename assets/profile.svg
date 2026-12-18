@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="772" viewBox="0 0 780 772" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="17" xml:space="preserve" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="676" viewBox="0 0 780 676" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="17" xml:space="preserve" role="img" aria-labelledby="title">
   <title id="title">Eurípedes Cabral | Senior Frontend &amp; Full Stack Engineer</title>
-  <rect width="780" height="772" rx="8" fill="#1E1F1C"/>
-  <rect y="35" width="780" height="737" fill="#272822"/>
-  <rect y="35" width="47" height="737" fill="#23241F"/>
+  <rect width="780" height="676" rx="8" fill="#1E1F1C"/>
+  <rect y="35" width="780" height="641" fill="#272822"/>
+  <rect y="35" width="47" height="641" fill="#23241F"/>
   <circle cx="17" cy="17" r="5" fill="#F92672"/>
   <circle cx="34" cy="17" r="5" fill="#FD971F"/>
   <circle cx="51" cy="17" r="5" fill="#A6E22E"/>
@@ -33,10 +33,6 @@
     <text x="40" y="598">23</text>
     <text x="40" y="622">24</text>
     <text x="40" y="646">25</text>
-    <text x="40" y="670">26</text>
-    <text x="40" y="694">27</text>
-    <text x="40" y="718">28</text>
-    <text x="40" y="742">29</text>
   </g>
   <g fill="#F8F8F2">
     <text x="62" y="70" font-size="23"><tspan fill="#FF729E"># </tspan><tspan fill="#F8F8F2" font-weight="bold">Eurípedes Cabral</tspan></text>
@@ -49,17 +45,14 @@
     <text x="62" y="286">end-to-end tests for mobile onboarding with <tspan fill="#C7A6FF">BrowserStack</tspan>.</text>
     <text x="62" y="334">I built the <tspan fill="#66D9EF">Casa das Alianças</tspan> app for iOS and Android, from the</text>
     <text x="62" y="358">checkout APIs to animations that respect reduced motion settings.</text>
-    <text x="62" y="406"><tspan fill="#FF729E">## </tspan><tspan fill="#A6E22E" font-weight="bold">A bug I fixed</tspan></text>
-    <text x="62" y="430">At <tspan fill="#66D9EF">Hibu</tspan>, some answered calls showed up as missed. I traced the bug</text>
-    <text x="62" y="454">to out-of-order events and fixed the call routing state machine.</text>
-    <text x="62" y="502"><tspan fill="#FF729E">## </tspan><tspan fill="#A6E22E" font-weight="bold">How I work</tspan></text>
-    <text x="62" y="526">I set project rules for <tspan fill="#C7A6FF">Claude Code</tspan> and <tspan fill="#C7A6FF">Cursor</tspan>, then use them to</text>
-    <text x="62" y="550">draft regression tests and review code.</text>
-    <text x="62" y="598"><tspan fill="#66D9EF">Web       </tspan><tspan fill="#E6DB74">React · Next.js · GSAP · Motion for React</tspan></text>
-    <text x="62" y="622"><tspan fill="#66D9EF">Mobile    </tspan><tspan fill="#E6DB74">React Native · Expo · Reanimated</tspan></text>
-    <text x="62" y="646"><tspan fill="#66D9EF">Backend   </tspan><tspan fill="#E6DB74">Node.js · NestJS · GraphQL · REST · MongoDB</tspan></text>
-    <text x="62" y="670"><tspan fill="#66D9EF">Commerce  </tspan><tspan fill="#E6DB74">VTEX IO · FastStore</tspan></text>
-    <text x="62" y="694"><tspan fill="#66D9EF">Tests     </tspan><tspan fill="#E6DB74">Jest · React Testing Library · BrowserStack</tspan></text>
-    <text x="62" y="742"><tspan fill="#66D9EF" text-decoration="underline">linkedin.com/in/euripedescabral</tspan></text>
+    <text x="62" y="406"><tspan fill="#FF729E">## </tspan><tspan fill="#A6E22E" font-weight="bold">How I work</tspan></text>
+    <text x="62" y="430">I set project rules for <tspan fill="#C7A6FF">Claude Code</tspan> and <tspan fill="#C7A6FF">Cursor</tspan>, then use them to</text>
+    <text x="62" y="454">draft regression tests and review code.</text>
+    <text x="62" y="502"><tspan fill="#66D9EF">Web       </tspan><tspan fill="#E6DB74">React · Next.js · GSAP · Motion for React</tspan></text>
+    <text x="62" y="526"><tspan fill="#66D9EF">Mobile    </tspan><tspan fill="#E6DB74">React Native · Expo · Reanimated</tspan></text>
+    <text x="62" y="550"><tspan fill="#66D9EF">Backend   </tspan><tspan fill="#E6DB74">Node.js · NestJS · GraphQL · REST · MongoDB</tspan></text>
+    <text x="62" y="574"><tspan fill="#66D9EF">Commerce  </tspan><tspan fill="#E6DB74">VTEX IO · FastStore</tspan></text>
+    <text x="62" y="598"><tspan fill="#66D9EF">Tests     </tspan><tspan fill="#E6DB74">Jest · React Testing Library · BrowserStack</tspan></text>
+    <text x="62" y="646"><tspan fill="#66D9EF" text-decoration="underline">linkedin.com/in/euripedescabral</tspan></text>
   </g>
 </svg>
